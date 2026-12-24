@@ -25,3 +25,10 @@ DNS:
 
 - `phootflow.com`: registros A a `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
 - `www`: CNAME a `davidcaptart-glitch.github.io`
+
+## La página (`src/`)
+
+- **Oficios de la portada: `src/data/trades.ts`.** Para poner, quitar u ordenar uno solo se toca ese archivo
+  (y sus imágenes: `public/assets/web/<id>.webp`, `<id>-m.webp` y `icons/<id>.svg`).
+- Módulos: `src/data/modules.ts` · Textos ES/EN: `src/i18n/translations.ts` · Descargas: `src/config/download.ts`.
+- Las secciones conservan los enlaces antiguos (`#download`, `#mobile`, `#escanear`, `#contact`…) junto a los nuevos.

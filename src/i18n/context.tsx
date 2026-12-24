@@ -1,10 +1,10 @@
-import { createContext, useContext, useState, useCallback, type ReactNode } from 'react';
+import { createContext, useContext, useState, useCallback, useEffect, type ReactNode } from 'react';
 import { translations, type Lang } from './translations';
 
 interface I18nContextValue {
   lang: Lang;
   setLang: (lang: Lang) => void;
-  t: typeof translations.en;
+  t: typeof translations.es;
 }
 
 const I18nContext = createContext<I18nContextValue | null>(null);
@@ -14,7 +14,7 @@ function getInitialLang(): Lang {
     const stored = localStorage.getItem('phootflow-lang');
     if (stored === 'en' || stored === 'es') return stored;
     if (navigator.language.startsWith('es')) return 'es';
-  } catch {}
+  } catch { /* sin almacenamiento: el idioma por defecto */ }
   return 'en';
 }
 
@@ -23,10 +23,16 @@ export function I18nProvider({ children }: { children: ReactNode }) {
 
   const setLang = useCallback((next: Lang) => {
     setLangState(next);
-    try { localStorage.setItem('phootflow-lang', next); } catch {}
+    try { localStorage.setItem('phootflow-lang', next); } catch { /* sin almacenamiento */ }
   }, []);
 
-  const t = translations[lang] as typeof translations.en;
+  const t = translations[lang];
+
+  useEffect(() => {
+    document.documentElement.lang = lang;
+    document.title = t.meta.title;
+    document.querySelector('meta[name="description"]')?.setAttribute('content', t.meta.description);
+  }, [lang, t]);
 
   return (
     <I18nContext.Provider value={{ lang, setLang, t }}>
