@@ -6,7 +6,7 @@ import {
 import { useState, useRef } from 'react';
 import { useI18n } from '@/i18n/context';
 import type { Lang } from '@/i18n/translations';
-import { DOWNLOAD_URL_WINDOWS, RELEASES_URL, APP_VERSION, MOBILE_LITE_URL, MOBILE_PRO_URL } from '@/config/download';
+import { DOWNLOAD_URL_WINDOWS, RELEASES_URL, APP_VERSION, MOBILE_LITE_URL, MOBILE_PRO_URL, SCAN_APK_URL, SCAN_INFO_URL } from '@/config/download';
 import ContactForm from '@/components/ContactForm';
 
 /* ─── Motion variants ─────────────────────────────────── */
@@ -668,6 +668,25 @@ export default function Landing() {
                 </motion.a>
               </motion.div>
             ))}
+          </div>
+
+          {/* Escanear (Android, versión de prueba) */}
+          <div id="escanear" className="mt-5 p-7 md:p-8 rounded-3xl flex flex-col md:flex-row md:items-center gap-6 scroll-mt-20" style={{ background: 'rgba(255,255,255,0.03)', border: '1px solid rgba(255,255,255,0.08)' }}>
+            <div className="flex-1">
+              <div className="flex flex-wrap items-center gap-3 mb-3">
+                <span className="text-white/90 text-[17px] font-semibold">{t.mobile.scan.name}</span>
+                <span className="text-[11px] text-white/50 px-2.5 py-1 rounded-full whitespace-nowrap" style={{ border: '1px solid rgba(255,255,255,0.1)' }}>{t.mobile.scan.badge}</span>
+              </div>
+              <p className="text-white/65 text-[14px] leading-relaxed mb-3">{t.mobile.scan.desc}</p>
+              <p className="text-white/45 text-[12px] leading-relaxed">{t.mobile.scan.note}</p>
+            </div>
+            <div className="flex flex-col items-center gap-3 flex-shrink-0">
+              <a href={SCAN_APK_URL} className="btn-brand gap-2 text-[14px] px-6 py-3 justify-center">
+                <Download className="w-4 h-4" />
+                {t.mobile.scan.cta}
+              </a>
+              <a href={SCAN_INFO_URL} target="_blank" rel="noopener noreferrer" className="text-white/55 hover:text-white/80 text-[12.5px] underline underline-offset-4">{t.mobile.scan.more}</a>
+            </div>
           </div>
 
           <ul className="mt-8 space-y-2.5 max-w-[620px] mx-auto">

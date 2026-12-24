@@ -21,3 +21,7 @@ export const APP_VERSION: string = import.meta.env.VITE_APP_VERSION || '';
 /** Apps para móvil (PWA en Vercel, con los subdominios lite./pro.phootflow.com). */
 export const MOBILE_LITE_URL: string = import.meta.env.VITE_MOBILE_LITE_URL || 'https://lite.phootflow.com';
 export const MOBILE_PRO_URL: string = import.meta.env.VITE_MOBILE_PRO_URL || 'https://pro.phootflow.com';
+
+/** «Escanear» para Android (versión de prueba): APK en las versiones de phootflow-mobile. Al publicar otra, cambia la etiqueta. */
+export const SCAN_APK_URL = 'https://github.com/davidcaptart-glitch/phootflow-mobile/releases/download/escanear-prueba-1/PhootFlow-Escanear-prueba.apk';
+export const SCAN_INFO_URL = 'https://github.com/davidcaptart-glitch/phootflow-mobile/releases/tag/escanear-prueba-1';

@@ -132,6 +132,14 @@ export const translations = {
         note: 'First version: development already works; retouching and full design arrive in the next updates.',
         cta: 'Open PhootFlow Pro',
       },
+      scan: {
+        name: 'PhootFlow Scan',
+        badge: 'Test version · Android',
+        desc: 'Walk around an object with your phone and it takes the photos for you. Then send them to your PC to build the 3D model.',
+        note: 'Test version: not tried on real phones yet, so it may fail. The 3D model is built with the next version of PhootFlow for Windows, not released yet. Scanning needs no key.',
+        cta: 'Download (92 MB)',
+        more: 'Before you install it',
+      },
     },
     contact: {
       tag: 'License & contact',
@@ -353,6 +361,14 @@ export const translations = {
         ],
         note: 'Primera versión: el revelado ya funciona; el retoque y el diseño completo llegan en las próximas actualizaciones.',
         cta: 'Abrir PhootFlow Pro',
+      },
+      scan: {
+        name: 'PhootFlow Escanear',
+        badge: 'Versión de prueba · Android',
+        desc: 'Da la vuelta a un objeto con el móvil y él hace las fotos solo. Después las pasas a tu PC para sacar el modelo 3D.',
+        note: 'Versión de prueba: aún no se ha probado en móviles de verdad y puede fallar. El modelo 3D se hace con la próxima versión de PhootFlow para Windows, que todavía no está publicada. Escanear no necesita clave.',
+        cta: 'Descargar (92 MB)',
+        more: 'Antes de instalarla',
       },
     },
     contact: {
