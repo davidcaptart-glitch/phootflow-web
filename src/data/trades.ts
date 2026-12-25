@@ -2,7 +2,7 @@
  * Los oficios de la portada. ÚNICO sitio que hay que tocar para poner, quitar u ordenar uno:
  * borra su bloque y desaparece de la página; no hay que cambiar nada más.
  *
- * - `available`: true = se puede hacer hoy con la versión publicada; false = llega con la próxima (NEXT_VERSION).
+ * - `available`: true = se puede hacer hoy con la versión publicada; false = en preparación (el espacio aún no se abre con cualquier licencia).
  * - `modules`: los módulos con los que se trabaja (se enseñan debajo del texto).
  * - Imágenes: public/assets/web/<id>.webp (ordenador, 1,86:1) y <id>-m.webp (móvil, 1,45:1).
  * - Icono: public/assets/web/icons/<id>.svg.
@@ -27,8 +27,8 @@ export const TRADES: Trade[] = [
     color: '#FF8FC4',
     name: { es: 'Bodas y celebraciones', en: 'Weddings and celebrations' },
     text: {
-      es: 'Abre la carpeta de la sesión: elige las buenas, las iguala y prepara la entrega. Tú retocas las que quieras. Con la 1.01.0, además, su espacio propio con cronología y álbum.',
-      en: 'Open the session folder: it picks the good ones, matches them and gets the delivery ready. You retouch the ones you want. With 1.01.0, it also gets its own space with a timeline and album.',
+      es: 'Abre la carpeta de la sesión: elige las buenas, las iguala y prepara la entrega. Tú retocas las que quieras. Tiene su espacio propio, con cronología y álbum.',
+      en: 'Open the session folder: it picks the good ones, matches them and gets the delivery ready. You retouch the ones you want. It has its own space, with a timeline and album.',
     },
     modules: ['Events', 'Studio', 'Edits'],
     alt: { es: 'Studio revelando una foto de unas alianzas sobre una flor blanca', en: 'Studio developing a photo of wedding rings on a white flower' },
@@ -39,8 +39,8 @@ export const TRADES: Trade[] = [
     color: '#FFC2A1',
     name: { es: 'Retrato', en: 'Portrait' },
     text: {
-      es: 'Limpia la piel, da luz a los ojos y cuida el fondo, por capas y sin tocar tu foto original. Con la 1.01.0, además, su espacio propio con selección y niveles de retoque.',
-      en: 'Clean up skin, brighten eyes and take care of the background, in layers and without touching your original. With 1.01.0, it also gets its own space with photo selection and retouching levels.',
+      es: 'Limpia la piel, da luz a los ojos y cuida el fondo, por capas y sin tocar tu foto original. Tiene su espacio propio, con selección y niveles de retoque.',
+      en: 'Clean up skin, brighten eyes and take care of the background, in layers and without touching your original. It has its own space, with photo selection and retouching levels.',
     },
     modules: ['Events', 'Studio', 'Edits'],
     alt: { es: 'Edits con el retoque de retrato abierto sobre un busto de escayola', en: 'Edits with portrait retouching open on a plaster bust' },
@@ -51,8 +51,8 @@ export const TRADES: Trade[] = [
     color: '#FFA64D',
     name: { es: 'Deporte', en: 'Sports' },
     text: {
-      es: 'Aparta las movidas y las repetidas de cada ráfaga y encuadra la jugada. Con la 1.01.0, además, su espacio propio con clubes, equipos y deportistas.',
-      en: 'It sets aside blurry and repeated shots from each burst and frames the action. With 1.01.0, it also gets its own space with clubs, teams and athletes.',
+      es: 'Aparta las movidas y las repetidas de cada ráfaga y encuadra la jugada. Tiene su espacio propio, con clubes, equipos y deportistas.',
+      en: 'It sets aside blurry and repeated shots from each burst and frames the action. It has its own space, with clubs, teams and athletes.',
     },
     modules: ['Events', 'Studio', 'Edits'],
     alt: { es: 'Studio revelando la foto de un balón de baloncesto sobre el parqué', en: 'Studio developing a photo of a basketball on a wooden court' },
@@ -63,15 +63,15 @@ export const TRADES: Trade[] = [
     color: '#C9A2FF',
     name: { es: 'Noche y conciertos', en: 'Nightlife and concerts' },
     text: {
-      es: 'Iguala una noche entera de luces difíciles y dale el mismo estilo a todas las fotos. Con la 1.01.0, además, su espacio propio con eventos y artistas.',
-      en: 'Match a whole night of difficult lighting and give every photo the same style. With 1.01.0, it also gets its own space with events and artists.',
+      es: 'Iguala una noche entera de luces difíciles y dale el mismo estilo a todas las fotos. Tiene su espacio propio, con eventos y artistas.',
+      en: 'Match a whole night of difficult lighting and give every photo the same style. It has its own space, with events and artists.',
     },
     modules: ['Events', 'Studio', 'Edits'],
     alt: { es: 'Studio revelando la foto de un escenario vacío con focos de colores', en: 'Studio developing a photo of an empty stage with coloured spotlights' },
   },
   {
     id: 'product',
-    available: false,
+    available: true,
     color: '#8FB8FF',
     name: { es: 'Producto', en: 'Product' },
     text: {
@@ -83,7 +83,7 @@ export const TRADES: Trade[] = [
   },
   {
     id: 'real-estate',
-    available: false,
+    available: true,
     color: '#7FE3B0',
     name: { es: 'Inmobiliaria', en: 'Real estate' },
     text: {
@@ -95,7 +95,7 @@ export const TRADES: Trade[] = [
   },
   {
     id: 'brand',
-    available: false,
+    available: true,
     color: '#B7A0FF',
     name: { es: 'Marca y diseño gráfico', en: 'Branding and graphic design' },
     text: {
@@ -119,7 +119,7 @@ export const TRADES: Trade[] = [
   },
   {
     id: 'tattoo',
-    available: false,
+    available: true,
     color: '#FF9C9C',
     name: { es: 'Tatuaje', en: 'Tattoo' },
     text: {
@@ -131,7 +131,7 @@ export const TRADES: Trade[] = [
   },
   {
     id: 'dtf',
-    available: false,
+    available: true,
     color: '#FF9F7A',
     name: { es: 'Estampación textil', en: 'Garment printing' },
     text: {
@@ -143,7 +143,7 @@ export const TRADES: Trade[] = [
   },
   {
     id: 'signage',
-    available: false,
+    available: true,
     color: '#7FE0E6',
     name: { es: 'Rotulación', en: 'Signage' },
     text: {

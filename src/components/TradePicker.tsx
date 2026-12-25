@@ -52,7 +52,7 @@ export default function TradePicker() {
           >
             <img src={`/assets/web/icons/${x.id}.svg`} alt="" width="26" height="26" />
             <span>{x.name[lang]}</span>
-            {!x.available && <em>1.01.0</em>}
+            {!x.available && <em>{t.soon}</em>}
           </button>
         ))}
       </div>

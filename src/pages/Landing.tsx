@@ -171,7 +171,7 @@ export default function Landing() {
           ))}
           <div className="library">
             <div>
-              <h4>Library <Tag available={false} /></h4>
+              <h4>Library <Tag available /></h4>
               <p>{t.modules.library}</p>
             </div>
             <img src="/assets/web/library.webp" alt={t.modules.libraryAlt} width="900" height="560" loading="lazy" />

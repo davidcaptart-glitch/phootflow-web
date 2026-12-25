@@ -39,9 +39,9 @@ export const MODULE_GROUPS: ModuleGroup[] = [
     alt: { es: 'Flow maquetando un catálogo de cosmética de ejemplo', en: 'Flow laying out a sample cosmetics catalogue' },
     modules: [
       { id: 'graphics', name: 'Graphics', available: true, text: { es: 'Invitaciones, carteles, posts y tarjetas, con plantillas.', en: 'Invitations, posters, posts and cards, with templates.' } },
-      { id: 'vector', name: 'Vector', available: false, text: { es: 'Logos e ilustraciones nítidos a cualquier tamaño.', en: 'Logos and illustrations that stay sharp at any size.' } },
-      { id: 'flow', name: 'Flow', available: false, text: { es: 'Álbumes, catálogos, revistas, lonas y rótulos para imprenta.', en: 'Albums, catalogues, magazines, banners and signs for print.' } },
-      { id: 'fashion', name: 'Fashion', available: false, text: { es: 'Tu diseño en una prenda, vista en 3D antes de fabricarla.', en: 'Your design on a garment, seen in 3D before you make it.' } },
+      { id: 'vector', name: 'Vector', available: true, text: { es: 'Logos e ilustraciones nítidos a cualquier tamaño.', en: 'Logos and illustrations that stay sharp at any size.' } },
+      { id: 'flow', name: 'Flow', available: true, text: { es: 'Álbumes, catálogos, revistas, lonas y rótulos para imprenta.', en: 'Albums, catalogues, magazines, banners and signs for print.' } },
+      { id: 'fashion', name: 'Fashion', available: true, text: { es: 'Tu diseño en una prenda, vista en 3D antes de fabricarla.', en: 'Your design on a garment, seen in 3D before you make it.' } },
     ],
   },
   {
@@ -51,9 +51,9 @@ export const MODULE_GROUPS: ModuleGroup[] = [
     mobileSize: [760, 560],
     alt: { es: 'Sculpt modelando un pequeño duende verde', en: 'Sculpt modelling a small green goblin' },
     modules: [
-      { id: 'forms', name: 'Forms', available: false, text: { es: 'Piezas con medidas exactas, para fabricar o imprimir.', en: 'Parts with exact measurements, to manufacture or print.' } },
-      { id: 'sculpt', name: 'Sculpt', available: false, text: { es: 'De un dibujo a una figura, con pinceles.', en: 'From a drawing to a figure, with brushes.' } },
-      { id: 'render', name: 'Render', available: false, text: { es: 'Imágenes realistas de un objeto 3D, con su luz y sus materiales.', en: 'Realistic images of a 3D object, with its own light and materials.' } },
+      { id: 'forms', name: 'Forms', available: true, text: { es: 'Piezas con medidas exactas, para fabricar o imprimir.', en: 'Parts with exact measurements, to manufacture or print.' } },
+      { id: 'sculpt', name: 'Sculpt', available: true, text: { es: 'De un dibujo a una figura, con pinceles.', en: 'From a drawing to a figure, with brushes.' } },
+      { id: 'render', name: 'Render', available: true, text: { es: 'Imágenes realistas de un objeto 3D, con su luz y sus materiales.', en: 'Realistic images of a 3D object, with its own light and materials.' } },
     ],
   },
 ];
