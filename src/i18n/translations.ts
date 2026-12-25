@@ -90,7 +90,7 @@ const es = {
     sent: 'Solicitud enviada. Te contactaremos pronto por correo o teléfono.',
     error: 'No se ha podido enviar. Inténtalo de nuevo en un momento.',
   },
-  footer: { copyright: '© 2026 PhootFlow. Todos los derechos reservados.', releases: 'Todas las versiones' },
+  footer: { copyright: '© 2026 PhootFlow. Todos los derechos reservados.', releases: 'Todas las versiones', madeBy: 'Desarrollado por WAI Code' },
 };
 
 const en: typeof es = {
@@ -183,7 +183,7 @@ const en: typeof es = {
     sent: 'Request sent. We will contact you soon by email or phone.',
     error: 'It could not be sent. Please try again in a moment.',
   },
-  footer: { copyright: '© 2026 PhootFlow. All rights reserved.', releases: 'All versions' },
+  footer: { copyright: '© 2026 PhootFlow. All rights reserved.', releases: 'All versions', madeBy: 'Developed by WAI Code' },
 };
 
 export const translations = { es, en };

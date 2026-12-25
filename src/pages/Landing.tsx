@@ -218,6 +218,7 @@ export default function Landing() {
       </main>
       <footer className="footer">
         <span>{t.footer.copyright}</span>
+        <a href="https://waicode.es">{t.footer.madeBy}</a>
         <a href={RELEASES_URL}>{t.footer.releases}</a>
       </footer>
     </>
